@@ -1,6 +1,6 @@
 # StoryCAD Legacy STBX Conversion Tool
 
-The facts about this repo for an AI session. The development process is not in this file.
+The facts about this repo for an AI session. The development process is `process.md` in the repo `storybuilder-org/process`.
 
 ## What it is
 
